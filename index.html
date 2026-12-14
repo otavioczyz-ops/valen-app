@@ -1,1 +1,10 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VALEN</title><link rel="icon" href="valen-64.png"><link rel="apple-touch-icon" href="valen-180.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="VALEN"><meta name="theme-color" content="#171717"><style>body{background:#171717;color:#f5f3ed;font:16px system-ui;display:grid;place-items:center;min-height:95vh;text-align:center}img{width:100px}a{display:inline-block;background:#f5f3ed;color:#171717;padding:14px 24px;border-radius:10px;text-decoration:none}</style></head><body><main><img src="valen-192.png" alt="VALEN"><h1>VALEN</h1><p>Performance Suite</p><a href="https://script.google.com/macros/s/AKfycbyI2i7L-XKo4WH0KK0wJwI1px78ZwGK77RF16UwxOgeIRFISvYG2hKJCBtiOuhMt4NjSg/exec">Abrir VALEN</a></main></body></html>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VALEN</title><link rel="icon" href="valen-64.png"><link rel="apple-touch-icon" href="valen-180.png"><link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="VALEN"><meta name="theme-color" content="#171717"><style>body{background:#171717;color:#f5f3ed;font:16px system-ui;display:grid;place-items:center;min-height:95vh;text-align:center}img{width:100px}a{display:inline-block;background:#f5f3ed;color:#171717;padding:14px 24px;border-radius:10px;text-decoration:none}</style></head><body><main><img src="valen-192.png" alt="VALEN"><h1>VALEN</h1><p>Performance Suite</p><a href="https://script.google.com/macros/s/AKfycbyI2i7L-XKo4WH0KK0wJwI1px78ZwGK77RF16UwxOgeIRFISvYG2hKJCBtiOuhMt4NjSg/exec">Abrir VALEN</a></main><script>
+(function(){
+ const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+ if (!standalone) return;
+ const key = 'valen-launch-once';
+ try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key,'1'); } catch(e) { return; }
+ const link = document.querySelector('main a');
+ if (link) location.assign(link.href);
+})();
+</script></body></html>
